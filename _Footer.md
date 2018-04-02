@@ -1,1 +1,1 @@
-_Bangalore Boys - research group for blochchain & machine learning innovations_
+_BangaloreBoyz - research group for blochchain & machine learning innovations_
